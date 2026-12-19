@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "SENTINEL 1 Install",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "install.sh",
+        "--with-tests"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "SENTINEL 2 Start",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "start.sh"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "SENTINEL 3 Test",
+      "type": "process",
+      "command": ".venv/bin/python",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "SENTINEL 4 Stop",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "stop.sh"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "event_id": "member1:lab-run-01:0001",
+  "timestamp": "2026-01-01T00:00:00.000000Z",
+  "source_ip": "192.0.2.20",
+  "destination_ip": "198.51.100.10",
+  "protocol": "TCP",
+  "source_port": 54321,
+  "destination_port": 443,
+  "packet_size": 74,
+  "tcp_flags": "S",
+  "event_type": "connection_attempt",
+  "interface": "lab0",
+  "event_source": "member1:packet-monitor",
+  "capture_mode": "integration"
+}

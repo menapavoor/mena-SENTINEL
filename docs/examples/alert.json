@@ -1,0 +1,52 @@
+{
+  "alert_id": "72746028-8b8d-5cb8-9256-0a64b61b91a1",
+  "detection_type": "port_scan",
+  "source_ip": "192.0.2.13",
+  "destination_ip": "198.51.100.10",
+  "detected_at": "2026-01-01T00:00:00.900000+00:00",
+  "risk": {
+    "score": 80,
+    "severity": "Critical",
+    "contributions": [
+      [
+        "connection_rate",
+        30
+      ],
+      [
+        "port_scan",
+        50
+      ]
+    ]
+  },
+  "description": "Connection attempts to multiple ports on one host",
+  "evidence": {
+    "count": 13,
+    "threshold": 10,
+    "window": 10.0,
+    "first_seen": "2026-01-01T00:00:00+00:00",
+    "latest_seen": "2026-01-01T00:00:05.400000+00:00",
+    "destination_ports": [
+      443,
+      8000,
+      8001,
+      8002,
+      8003,
+      8004,
+      8005,
+      8006,
+      8007,
+      8008,
+      8009,
+      8010,
+      8011
+    ],
+    "destination_hosts": [],
+    "connections_per_second": null
+  },
+  "recommended_response": "Review the connection records for this source.",
+  "status": "New",
+  "first_seen": "2026-01-01T00:00:00+00:00",
+  "last_seen": "2026-01-01T00:00:05.400000+00:00",
+  "occurrence_count": 46,
+  "data_source": "simulation:combined"
+}

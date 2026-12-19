@@ -1,0 +1,37 @@
+{
+  "receiver": "mock",
+  "disposition": "received_for_policy_review",
+  "applied": false,
+  "recommendation": {
+    "alert_id": "72746028-8b8d-5cb8-9256-0a64b61b91a1",
+    "source_ip": "192.0.2.13",
+    "risk_score": 80,
+    "evidence": {
+      "connections_per_second": null,
+      "count": 13,
+      "destination_hosts": [],
+      "destination_ports": [
+        443,
+        8000,
+        8001,
+        8002,
+        8003,
+        8004,
+        8005,
+        8006,
+        8007,
+        8008,
+        8009,
+        8010,
+        8011
+      ],
+      "first_seen": "2026-01-01T00:00:00+00:00",
+      "latest_seen": "2026-01-01T00:00:05.400000+00:00",
+      "threshold": 10,
+      "window": 10.0
+    },
+    "suggested_duration_seconds": 1800,
+    "policy_validation_required": true,
+    "simulation_only": true
+  }
+}
